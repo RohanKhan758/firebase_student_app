@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "384546612108",
+    "project_id": "fir-student-app-1497c",
+    "storage_bucket": "fir-student-app-1497c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:384546612108:android:eddcd99969ef6660c5eca9",
+        "android_client_info": {
+          "package_name": "com.example.firebase_student_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrOg8sslLhw2sQatmEzg4A2prHqHUBUd8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:384546612108:android:4ec1692d3458cf48c5eca9",
+        "android_client_info": {
+          "package_name": "com.example.firebase_students_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrOg8sslLhw2sQatmEzg4A2prHqHUBUd8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
